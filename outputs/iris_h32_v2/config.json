@@ -1,0 +1,16 @@
+{
+  "epochs": 30,
+  "lr": 0.01,
+  "batch_size": 32,
+  "seed": 42,
+  "device": "cpu",
+  "out": "outputs/iris_h32_v2",
+  "smoke": false,
+  "dataset": "iris",
+  "hidden": 32,
+  "data_root": "./data",
+  "download": false,
+  "train_limit": 5000,
+  "python": "3.12.10",
+  "torch": "2.15.0+cpu"
+}
